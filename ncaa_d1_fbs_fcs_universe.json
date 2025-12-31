@@ -1,0 +1,289 @@
+{
+  "leagueName": "NCAA Division I Universe",
+  "season": 2026,
+  "leagueLogo": "https://upload.wikimedia.org/wikipedia/commons/a/a7/NCAA_logo.svg",
+
+  "divisions": [
+    {
+      "name": "FBS",
+      "playoffTeams": 12,
+      "conferences": [
+        {
+          "name": "SEC",
+          "prestige": 95,
+          "teams": [
+            {"name":"Alabama","logo":"https://upload.wikimedia.org/wikipedia/commons/5/5c/Alabama_Crimson_Tide_logo.svg","primaryColor":"#9E1B32","secondaryColor":"#FFFFFF"},
+            {"name":"Auburn","logo":"https://upload.wikimedia.org/wikipedia/commons/9/9e/Auburn_Tigers_logo.svg","primaryColor":"#0C2340","secondaryColor":"#E87722"},
+            {"name":"Arkansas","logo":"https://upload.wikimedia.org/wikipedia/commons/3/3f/Arkansas_Razorbacks_logo.svg","primaryColor":"#9D2235","secondaryColor":"#000000"},
+            {"name":"Florida","logo":"https://upload.wikimedia.org/wikipedia/commons/8/88/Florida_Gators_logo.svg","primaryColor":"#0021A5","secondaryColor":"#FA4616"},
+            {"name":"Georgia","logo":"https://upload.wikimedia.org/wikipedia/commons/3/30/Georgia_Bulldogs_logo.svg","primaryColor":"#BA0C2F","secondaryColor":"#000000"},
+            {"name":"Kentucky","logo":"https://upload.wikimedia.org/wikipedia/commons/5/5b/Kentucky_Wildcats_logo.svg","primaryColor":"#005DAA","secondaryColor":"#FFFFFF"},
+            {"name":"LSU","logo":"https://upload.wikimedia.org/wikipedia/commons/7/72/LSU_Tigers_logo.svg","primaryColor":"#461D7C","secondaryColor":"#FDD023"},
+            {"name":"Mississippi State","logo":"https://upload.wikimedia.org/wikipedia/commons/9/9a/Mississippi_State_Bulldogs_logo.svg","primaryColor":"#500000","secondaryColor":"#C0C0C0"},
+            {"name":"Missouri","logo":"https://upload.wikimedia.org/wikipedia/commons/4/4b/Missouri_Tigers_logo.svg","primaryColor":"#000000","secondaryColor":"#F1B82D"},
+            {"name":"Oklahoma","logo":"https://upload.wikimedia.org/wikipedia/commons/6/6e/Oklahoma_Sooners_logo.svg","primaryColor":"#841617","secondaryColor":"#000000"},
+            {"name":"Ole Miss","logo":"https://upload.wikimedia.org/wikipedia/commons/f/f1/Ole_Miss_Rebels_football_logo.svg","primaryColor":"#002145","secondaryColor":"#ED174C"},
+            {"name":"South Carolina","logo":"https://upload.wikimedia.org/wikipedia/commons/8/8e/South_Carolina_Gamecocks_logo.svg","primaryColor":"#73000A","secondaryColor":"#000000"},
+            {"name":"Tennessee","logo":"https://upload.wikimedia.org/wikipedia/commons/1/1b/Tennessee_Volunteers_logo.svg","primaryColor":"#FF8200","secondaryColor":"#FFFFFF"},
+            {"name":"Texas","logo":"https://upload.wikimedia.org/wikipedia/commons/8/8d/Texas_Longhorns_logo.svg","primaryColor":"#BF5700","secondaryColor":"#FFFFFF"},
+            {"name":"Texas A&M","logo":"https://upload.wikimedia.org/wikipedia/commons/5/5f/Texas_A%26M_Aggies_logo.svg","primaryColor":"#500000","secondaryColor":"#FFFFFF"},
+            {"name":"Vanderbilt","logo":"https://upload.wikimedia.org/wikipedia/commons/4/42/Vanderbilt_Commodores_logo.svg","primaryColor":"#000000","secondaryColor":"#BDAE79"}
+          ]
+        },
+
+        {
+          "name": "Big Ten",
+          "prestige": 94,
+          "teams": [
+            {"name":"Illinois","logo":"https://upload.wikimedia.org/wikipedia/commons/3/3c/Illinois_Fighting_Illini_logo.svg","primaryColor":"#E84A27","secondaryColor":"#13294B"},
+            {"name":"Indiana","logo":"https://upload.wikimedia.org/wikipedia/commons/8/8a/Indiana_Hoosiers_logo.svg","primaryColor":"#990000","secondaryColor":"#FFFFFF"},
+            {"name":"Iowa","logo":"https://upload.wikimedia.org/wikipedia/commons/2/2d/Iowa_Hawkeyes_logo.svg","primaryColor":"#000000","secondaryColor":"#FFCD00"},
+            {"name":"Maryland","logo":"https://upload.wikimedia.org/wikipedia/commons/5/5c/Maryland_Terrapins_logo.svg","primaryColor":"#CE1126","secondaryColor":"#FFD520"},
+            {"name":"Michigan","logo":"https://upload.wikimedia.org/wikipedia/commons/4/44/Michigan_Wolverines_logo.svg","primaryColor":"#00274C","secondaryColor":"#FFCB05"},
+            {"name":"Michigan State","logo":"https://upload.wikimedia.org/wikipedia/commons/1/1e/Michigan_State_Spartans_logo.svg","primaryColor":"#18453B","secondaryColor":"#FFFFFF"},
+            {"name":"Minnesota","logo":"https://upload.wikimedia.org/wikipedia/commons/7/7a/Minnesota_Golden_Gophers_logo.svg","primaryColor":"#7A0019","secondaryColor":"#FFCC33"},
+            {"name":"Nebraska","logo":"https://upload.wikimedia.org/wikipedia/commons/e/e5/Nebraska_Cornhuskers_logo.svg","primaryColor":"#E41C38","secondaryColor":"#FFFFFF"},
+            {"name":"Northwestern","logo":"https://upload.wikimedia.org/wikipedia/commons/7/7c/Northwestern_Wildcats_logo.svg","primaryColor":"#4E2A84","secondaryColor":"#FFFFFF"},
+            {"name":"Ohio State","logo":"https://upload.wikimedia.org/wikipedia/commons/0/0d/Ohio_State_Buckeyes_logo.svg","primaryColor":"#BB0000","secondaryColor":"#666666"},
+            {"name":"Penn State","logo":"https://upload.wikimedia.org/wikipedia/commons/1/11/Penn_State_Nittany_Lions_logo.svg","primaryColor":"#002D72","secondaryColor":"#FFFFFF"},
+            {"name":"Purdue","logo":"https://upload.wikimedia.org/wikipedia/commons/5/5d/Purdue_Boilermakers_logo.svg","primaryColor":"#CEB888","secondaryColor":"#000000"},
+            {"name":"Rutgers","logo":"https://upload.wikimedia.org/wikipedia/commons/2/2c/Rutgers_Scarlet_Knights_logo.svg","primaryColor":"#CC0033","secondaryColor":"#000000"},
+            {"name":"Wisconsin","logo":"https://upload.wikimedia.org/wikipedia/commons/1/1d/Wisconsin_Badgers_logo.svg","primaryColor":"#C5050C","secondaryColor":"#FFFFFF"},
+            {"name":"Oregon","logo":"https://upload.wikimedia.org/wikipedia/commons/f/f8/Oregon_Ducks_logo.svg","primaryColor":"#154733","secondaryColor":"#FEE123"},
+            {"name":"Washington","logo":"https://upload.wikimedia.org/wikipedia/commons/3/3b/Washington_Huskies_logo.svg","primaryColor":"#4B2E83","secondaryColor":"#B7A57A"},
+            {"name":"UCLA","logo":"https://upload.wikimedia.org/wikipedia/commons/2/21/UCLA_Bruins_logo.svg","primaryColor":"#2774AE","secondaryColor":"#FFD100"},
+            {"name":"USC","logo":"https://upload.wikimedia.org/wikipedia/commons/9/94/USC_Trojans_logo.svg","primaryColor":"#990000","secondaryColor":"#FFC72C"}
+          ]
+        },
+
+        {
+          "name": "Big 12",
+          "prestige": 90,
+          "teams": [
+            {"name":"Arizona"},{"name":"Arizona State"},{"name":"Baylor"},{"name":"BYU"},
+            {"name":"Cincinnati"},{"name":"Colorado"},{"name":"Houston"},{"name":"Iowa State"},
+            {"name":"Kansas"},{"name":"Kansas State"},{"name":"Oklahoma State"},{"name":"TCU"},
+            {"name":"Texas Tech"},{"name":"UCF"},{"name":"Utah"},{"name":"West Virginia"}
+          ]
+        },
+
+        {
+          "name": "ACC",
+          "prestige": 91,
+          "teams": [
+            {"name":"Boston College"},{"name":"California"},{"name":"Clemson"},{"name":"Duke"},
+            {"name":"Florida State"},{"name":"Georgia Tech"},{"name":"Louisville"},{"name":"Miami"},
+            {"name":"NC State"},{"name":"North Carolina"},{"name":"Pittsburgh"},{"name":"SMU"},
+            {"name":"Stanford"},{"name":"Syracuse"},{"name":"Virginia"},{"name":"Virginia Tech"},
+            {"name":"Wake Forest"}
+          ]
+        },
+
+        {
+          "name": "Pac-12",
+          "prestige": 88,
+          "teams": [
+            {"name":"Oregon State"},{"name":"Washington State"},{"name":"Boise State"},
+            {"name":"San Diego State"},{"name":"Fresno State"},{"name":"Colorado State"},
+            {"name":"Utah State"},{"name":"Air Force"}
+          ]
+        },
+
+        {
+          "name": "AAC",
+          "prestige": 82,
+          "teams": [
+            {"name":"Army"},{"name":"Navy"},{"name":"East Carolina"},{"name":"Florida Atlantic"},
+            {"name":"Memphis"},{"name":"North Texas"},{"name":"Rice"},{"name":"South Florida"},
+            {"name":"Temple"},{"name":"Tulane"},{"name":"Tulsa"},{"name":"UTSA"}
+          ]
+        },
+
+        {
+          "name": "Sun Belt",
+          "prestige": 78,
+          "teams": [
+            {"name":"Appalachian State"},{"name":"Arkansas State"},{"name":"Coastal Carolina"},
+            {"name":"Georgia Southern"},{"name":"Georgia State"},{"name":"James Madison"},
+            {"name":"Louisiana"},{"name":"Louisiana Monroe"},{"name":"Marshall"},{"name":"Old Dominion"},
+            {"name":"South Alabama"},{"name":"Southern Miss"},{"name":"Texas State"},{"name":"Troy"}
+          ]
+        },
+
+        {
+          "name": "MAC",
+          "prestige": 75,
+          "teams": [
+            {"name":"Akron"},{"name":"Ball State"},{"name":"Bowling Green"},{"name":"Buffalo"},
+            {"name":"Central Michigan"},{"name":"Eastern Michigan"},{"name":"Kent State"},
+            {"name":"Miami (OH)"},{"name":"Northern Illinois"},{"name":"Ohio"},
+            {"name":"Toledo"},{"name":"Western Michigan"}
+          ]
+        },
+
+        {
+          "name": "Conference USA",
+          "prestige": 74,
+          "teams": [
+            {"name":"FIU"},{"name":"Jacksonville State"},{"name":"Kennesaw State"},
+            {"name":"Liberty"},{"name":"Louisiana Tech"},{"name":"Middle Tennessee"},
+            {"name":"New Mexico State"},{"name":"Sam Houston"},{"name":"UTEP"},
+            {"name":"Western Kentucky"}
+          ]
+        },
+
+        {
+          "name": "Independents",
+          "prestige": 89,
+          "teams": [
+            {"name":"Notre Dame","logo":"https://upload.wikimedia.org/wikipedia/commons/2/2e/Notre_Dame_Fighting_Irish_logo.svg","primaryColor":"#0C2340","secondaryColor":"#C99700"}
+          ]
+        }
+      ]
+    },
+
+    {
+      "name": "FCS",
+      "playoffTeams": 24,
+      "conferences": [
+        {
+          "name": "Big Sky",
+          "prestige": 70,
+          "teams": [
+            {"name":"Cal Poly"},{"name":"Eastern Washington"},{"name":"Idaho"},
+            {"name":"Idaho State"},{"name":"Montana"},{"name":"Montana State"},
+            {"name":"Northern Arizona"},{"name":"Northern Colorado"},{"name":"Portland State"},
+            {"name":"Sacramento State"},{"name":"UC Davis"},{"name":"Weber State"}
+          ]
+        },
+        {
+          "name": "MVFC",
+          "prestige": 74,
+          "teams": [
+            {"name":"Illinois State"},{"name":"Indiana State"},{"name":"Missouri State"},
+            {"name":"Murray State"},{"name":"North Dakota"},{"name":"North Dakota State"},
+            {"name":"Northern Iowa"},{"name":"South Dakota"},{"name":"South Dakota State"},
+            {"name":"Southern Illinois"},{"name":"Youngstown State"}
+          ]
+        },
+        {
+          "name": "CAA",
+          "prestige": 68,
+          "teams": [
+            {"name":"Albany"},{"name":"Bryant"},{"name":"Campbell"},{"name":"Delaware"},
+            {"name":"Elon"},{"name":"Hampton"},{"name":"Maine"},{"name":"Monmouth"},
+            {"name":"New Hampshire"},{"name":"Rhode Island"},{"name":"Richmond"},
+            {"name":"Stony Brook"},{"name":"Towson"},{"name":"Villanova"},
+            {"name":"William & Mary"}
+          ]
+        },
+        {
+          "name": "SoCon",
+          "prestige": 66,
+          "teams": [
+            {"name":"Chattanooga"},{"name":"Citadel"},{"name":"East Tennessee State"},
+            {"name":"Furman"},{"name":"Mercer"},{"name":"Samford"},{"name":"VMI"},
+            {"name":"Western Carolina"},{"name":"Wofford"}
+          ]
+        },
+        {
+          "name": "Southland",
+          "prestige": 64,
+          "teams": [
+            {"name":"Houston Christian"},{"name":"Incarnate Word"},{"name":"Lamar"},
+            {"name":"McNeese"},{"name":"Nicholls"},{"name":"Northwestern State"},
+            {"name":"Southeastern Louisiana"},{"name":"Texas A&M-Commerce"}
+          ]
+        },
+        {
+          "name": "WAC",
+          "prestige": 63,
+          "teams": [
+            {"name":"Abilene Christian"},{"name":"Southern Utah"},
+            {"name":"Stephen F. Austin"},{"name":"Tarleton State"},{"name":"Utah Tech"}
+          ]
+        },
+        {
+          "name": "Patriot League",
+          "prestige": 62,
+          "teams": [
+            {"name":"Bucknell"},{"name":"Colgate"},{"name":"Fordham"},
+            {"name":"Georgetown"},{"name":"Holy Cross"},{"name":"Lafayette"},{"name":"Lehigh"}
+          ]
+        },
+        {
+          "name": "Ivy League",
+          "prestige": 65,
+          "teams": [
+            {"name":"Brown"},{"name":"Columbia"},{"name":"Cornell"},{"name":"Dartmouth"},
+            {"name":"Harvard"},{"name":"Penn"},{"name":"Princeton"},{"name":"Yale"}
+          ]
+        },
+        {
+          "name": "MEAC",
+          "prestige": 61,
+          "teams": [
+            {"name":"Delaware State"},{"name":"Howard"},{"name":"Morgan State"},
+            {"name":"Norfolk State"},{"name":"North Carolina Central"},
+            {"name":"South Carolina State"}
+          ]
+        },
+        {
+          "name": "SWAC",
+          "prestige": 67,
+          "teams": [
+            {"name":"Alabama A&M"},{"name":"Alabama State"},{"name":"Alcorn State"},
+            {"name":"Arkansas-Pine Bluff"},{"name":"Bethune-Cookman"},{"name":"Florida A&M"},
+            {"name":"Grambling State"},{"name":"Jackson State"},
+            {"name":"Mississippi Valley State"},{"name":"Prairie View A&M"},
+            {"name":"Southern"},{"name":"Texas Southern"}
+          ]
+        },
+        {
+          "name": "NEC",
+          "prestige": 60,
+          "teams": [
+            {"name":"Central Connecticut"},{"name":"Duquesne"},{"name":"LIU"},
+            {"name":"Merrimack"},{"name":"Sacred Heart"},
+            {"name":"Saint Francis (PA)"},{"name":"Stonehill"},{"name":"Wagner"}
+          ]
+        },
+        {
+          "name": "Pioneer",
+          "prestige": 58,
+          "teams": [
+            {"name":"Butler"},{"name":"Davidson"},{"name":"Dayton"},{"name":"Drake"},
+            {"name":"Marist"},{"name":"Morehead State"},{"name":"Presbyterian"},
+            {"name":"San Diego"},{"name":"St. Thomas (MN)"},{"name":"Valparaiso"}
+          ]
+        },
+        {
+          "name": "OVC / Big South",
+          "prestige": 63,
+          "teams": [
+            {"name":"Austin Peay"},{"name":"Eastern Illinois"},{"name":"Gardner-Webb"},
+            {"name":"Lindenwood"},{"name":"Southeast Missouri State"},
+            {"name":"Tennessee State"},{"name":"Tennessee Tech"},{"name":"UT Martin"}
+          ]
+        }
+      ]
+    }
+  ],
+
+  "bowlGames": [
+    {"name":"Rose Bowl","logo":"https://upload.wikimedia.org/wikipedia/en/3/32/Rose_Bowl_Game_logo.svg"},
+    {"name":"Sugar Bowl","logo":"https://upload.wikimedia.org/wikipedia/en/5/5d/Sugar_Bowl_logo.svg"},
+    {"name":"Orange Bowl","logo":"https://upload.wikimedia.org/wikipedia/en/2/23/Orange_Bowl_logo.svg"},
+    {"name":"Fiesta Bowl","logo":"https://upload.wikimedia.org/wikipedia/en/8/88/Fiesta_Bowl_logo.svg"},
+    {"name":"Peach Bowl","logo":"https://upload.wikimedia.org/wikipedia/en/0/02/Peach_Bowl_logo.svg"},
+    {"name":"Cotton Bowl","logo":"https://upload.wikimedia.org/wikipedia/en/6/6a/Cotton_Bowl_Classic_logo.svg"},
+    {"name":"CFP National Championship","logo":"https://upload.wikimedia.org/wikipedia/en/7/7a/College_Football_Playoff_logo.svg"}
+  ],
+
+  "trophies": [
+    {"name":"CFP National Championship Trophy","logo":"https://upload.wikimedia.org/wikipedia/en/7/7a/College_Football_Playoff_logo.svg"},
+    {"name":"Heisman Trophy","logo":"https://upload.wikimedia.org/wikipedia/commons/4/47/Heisman_Trophy_Icon.svg"},
+    {"name":"Doak Walker Award","logo":"https://upload.wikimedia.org/wikipedia/commons/0/09/Doak_Walker_Award_logo.png"},
+    {"name":"Biletnikoff Award","logo":"https://upload.wikimedia.org/wikipedia/commons/3/3b/Fred_Biletnikoff_Award_logo.png"}
+  ]
+}
